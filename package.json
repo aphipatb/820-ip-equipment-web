@@ -1,0 +1,25 @@
+{
+  "name": "ip-equipment-web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+"build": "tsc",
+"watch": "tsc --watch"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kandanai-kwn/820_ip-equipment-web.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kandanai-kwn/820_ip-equipment-web/issues"
+  },
+  "homepage": "https://github.com/kandanai-kwn/820_ip-equipment-web#readme",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
